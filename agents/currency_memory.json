@@ -1,0 +1,1 @@
+{"last_amount": "300", "last_from": "USD", "last_to": "KRW", "history": [{"query": "Convert 100 USD to EUR", "amount": "100", "from": "USD", "to": "EUR", "result": 84.892918}, {"query": "convert 100 to KRW", "amount": "100", "from": "USD", "to": "KRW", "result": 143401.643537}, {"query": "convert 300", "amount": "300", "from": "USD", "to": "KRW", "result": 430204.930611}]}
